@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1039375882647",
+    "project_id": "kacsennger",
+    "storage_bucket": "kacsennger.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1039375882647:android:5c93dfb8b42dc3d5dd4cd2",
+        "android_client_info": {
+          "package_name": "com.kacsennger.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCdOxF3UQK3bLqIXr_A9NYdgi2ceAjQJk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
