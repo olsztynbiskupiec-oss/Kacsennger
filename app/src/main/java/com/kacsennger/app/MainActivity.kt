@@ -1,4 +1,3 @@
-```kotlin
 package com.kacsennger.app
 
 import android.os.Bundle
@@ -214,4 +213,3 @@ fun HomeScreen(email: String, onLogout: () -> Unit) {
         }
     }
 }
-```
